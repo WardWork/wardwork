@@ -28,7 +28,7 @@ Build first: `ward.supply`, `ward.parse`, `ward.secret` and the `ward.fuzz` conv
 | Item | Details |
 |---|---|
 | Name | WardWork. Wards are protective barriers. |
-| Website and code | wardwork.org; github.com/wardwork/wardwork, a monorepo with `workspace.blood` at the root. The canonical copy is on a self-hosted Forgejo, mirrored to GitHub. |
+| Website and code | wardwork.org; github.com/wardwork/wardwork, a monorepo with `workspace.blood` at the root. The public GitHub repository is the canonical copy. |
 | Packages | **The package name equals its namespace:** `ward.parse`, `ward.secret`, `ward.crypto`, `ward.crypto.awslc_fips`. |
 | CLI | `wardwork`, not a bare `ward`, which is crowded on GitHub. |
 | License | Apache-2.0, as already committed in the repository. It carries an explicit patent grant. |
