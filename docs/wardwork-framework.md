@@ -1,6 +1,6 @@
 # WardWork: a security library framework for Blood
 
-*Prepared for Steve (blocksentience, llc). Project home: wardwork.org · github.com/wardwork. Revision 2, Dec 31, 2026.*
+*Project home: wardwork.org · github.com/wardwork. Revision 2, Dec 31, 2026.*
 
 *Blood facts were checked against `anomalyco/blood` `dev` at `6be5308` and `74aa2a5`, plus its published security advisories. Minimum toolchain: v0.0.29.*
 
